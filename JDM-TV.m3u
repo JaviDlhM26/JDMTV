@@ -29,6 +29,15 @@ plugin://plugin.video.extractor/?url=https%3A%2F%2Ftvf90.com%2Fonline.php%3Fstre
 #EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Deportes",Win+ Futbol
 plugin://plugin.video.extractor/?url=https://tvf90.com/online.php?stream=winsportsplus&referer=https://tvf90.com/
 
+#EXTINF:-1 tvg-id="DSports.us@SD" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes",DSports
+plugin://plugin.video.extractor/?url=https%3A%2F%2Ftvf90.com%2Fonline.php%3Fstream%3Ddsports
+
+#EXTINF:-1 tvg-id="DSports2.us@SD" tvg-name="DSports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" group-title="Deportes",DSports 2
+plugin://plugin.video.extractor/?url=https%3A%2F%2Ftvf90.com%2Fonline.php%3Fstream%3Ddsports2
+
+#EXTINF:-1 tvg-id="DSports+.us@DS" tvg-name="DSports Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/DirecTV_Sports%2B_Latin_America_%282018%29.png/960px-DirecTV_Sports%2B_Latin_America_%282018%29.png" group-title="Deportes",DSports Plus
+plugin://plugin.video.extractor/?url=https%3A%2F%2Ftvf90.com%2Fonline.php%3Fstream%3Ddsportsplus
+
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN Latin America Colombia HD
 plugin://plugin.video.extractor/?url=https://tvf90.com/online/canal.php?stream=espn&referer=https://tvf90.com/
 
