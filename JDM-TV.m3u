@@ -69,7 +69,7 @@ https://stream1.bitred.cl/nuestra-tele/index.m3u8
 plugin://plugin.video.extractor/?url=https://embed.saohgdassregions.com/embed/starchannel.php&referer=https://embed.saohgdassregions.com/
 
 #EXTINF:-1 tvg-id="DisneyChannel.us@SD" tvg-logo="https://i.imgur.com/aOa73uT.png" group-title="Kids",Disney Channel
-http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
+plugin://plugin.video.extractor/?url=https%3A%2F%2Fwww.tvplusgratis.org%2Fdisney-channel-en-vivo.php
 
 #EXTINF:-1 tvg-id="DisneyJunior.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/1920px-2024_Disney_Jr._Logo.svg.png" group-title="Kids",Disney Jr.
 http://181.78.14.26:4000/play/a073/index.m3u8
