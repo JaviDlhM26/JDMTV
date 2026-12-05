@@ -1,0 +1,95 @@
+#EXTM3U x-tvg url=""
+
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Nacionales",Caracol TV SD
+http://167.249.23.102:8000/play/a0i1/index.m3u8
+
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Nacionales",Caracol TV HD
+http://181.78.8.199:8000/play/a0b0/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Nacionales",Canal RCN SD
+http://45.173.231.22:8000/play/a00a/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Nacionales",Canal RCN HD
+http://181.78.17.228:8081/RCN-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="CaracolHD2.co@SD" tvg-logo="https://i.imgur.com/Fww94l9.png" group-title="Nacionales",Caracol HD2
+http://190.109.2.92:8000/play/a05u/index.m3u8
+
+#EXTINF:-1 tvg-id="RCNHD2.co@SD" tvg-logo="https://i.imgur.com/SrMPTfc.png" group-title="Nacionales",Canal RCN HD2
+http://181.78.14.26:4000/play/a07m/index.m3u8
+
+#EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="Nacionales;Regionales",Telecaribe
+http://138.121.15.230:9002/TELECARIBE/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="WinSports.co@SD" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="Deportes",Win Sport
+#KODIPROP:inputstream=inputstream.adaptive
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8
+
+#EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Deportes",Win+ Futbol
+plugin://plugin.video.extractor/?url=https://tvf90.com/online.php?stream=winsportsplus&referer=https://tvf90.com/
+
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN Latin America Colombia HD
+plugin://plugin.video.extractor/?url=https://tvf90.com/online/canal.php?stream=espn&referer=https://tvf90.com/
+
+#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Deportes",ESPN 2 Latin America Colombia HD
+plugin://plugin.video.extractor/?url=https://tvf90.com/online/canal.php?stream=espn2&referer=https://tvf90.com/
+
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Deportes",ESPN 3 Latin America Colombia HD
+http://181.78.12.119:16123/play/ch18/index.m3u8
+
+#EXTINF:-1 tvg-id="LaKalle.co@SD" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Musica",La Kalle
+https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
+
+#EXTINF:-1 tvg-id="BluRadio.co@SD" tvg-logo="https://i.imgur.com/w2t8CGT.png" group-title="Noticias",Blu Radio
+https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
+
+#EXTINF:-1 tvg-id="NTN24.co@SD" tvg-logo="https://i.imgur.com/UoKmSAP.png" group-title="Noticias",NTN24
+https://stream1.bitred.cl/ntn24/index.m3u8
+
+#EXTINF:-1 tvg-id="NoticiasRCN.co@SD" tvg-logo="https://i.imgur.com/FMX4QCM.png" group-title="Noticias",Noticias RCN
+https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
+
+#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Nacionales",Caracol Internacional
+http://190.123.76.22:8002/play/a06j/index.m3u8
+
+#EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Nacionales",RCN Mas 1
+http://45.224.96.220:18000/play/a098/index.m3u8
+
+#EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Nacionales",RCN Mas 2
+https://rcntv-rcnmas-1-us.roku.wurl.tv/3000.m3u8
+
+#EXTINF:-1 tvg-id="RCNNovelas.co@SD" tvg-logo="https://i.imgur.com/9wxdWNQ.png" group-title="Nacionales",RCN Novelas
+https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NuestraTeleInternacional.co@SD" tvg-logo="https://i.imgur.com/JoGQqmP.png" group-title="Nacionales",Nuestra Tele Internacional
+https://stream1.bitred.cl/nuestra-tele/index.m3u8
+
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Series;Peliculas",Star Channel
+plugin://plugin.video.extractor/?url=https://embed.saohgdassregions.com/embed/starchannel.php&referer=https://embed.saohgdassregions.com/
+
+#EXTINF:-1 tvg-id="DisneyChannel.us@SD" tvg-logo="https://i.imgur.com/aOa73uT.png" group-title="Kids",Disney Channel
+http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyJunior.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/1920px-2024_Disney_Jr._Logo.svg.png" group-title="Kids",Disney Jr.
+http://181.78.14.26:4000/play/a073/index.m3u8
+
+#EXTINF:-1 tvg-id="FXLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Series;Peliculas",FX
+http://168.196.127.137:6001/play/a05u/index.m3u8
+
+#EXTINF:-1 tvg-id="Tooncast.us@SD" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Kids",Tooncast
+http://190.61.42.218:9000/play/a06i/index.m3u8
+
+#EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Series;Peliculas",HBO
+https://streaming.onnethn.com/HBO/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Series;Peliculas",HBO+
+http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO2LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Series;Peliculas",HBO 2
+http://45.171.64.30:6060/play/a00i/index.m3u8
+
+#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Series;Peliculas",HBO Family
+http://45.171.64.30:6060/play/a00k/index.m3u8
+
