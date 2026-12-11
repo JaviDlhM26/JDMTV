@@ -81,18 +81,16 @@ https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
 
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Series;Peliculas",Star Channel
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://regionales.saohgdassregions.com:9092/playlist.php?id=54&sig=4b99fc0c0fa68625c54927530b6942d03dea99177f0fdc022e9d2840948004a2&expires=1796914145|Referer=https://embed.saohgdassregions.com/&Origin=https://embed.saohgdassregions.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannel.us@SD" tvg-logo="https://i.imgur.com/aOa73uT.png" group-title="Kids",Disney Channel
-plugin://plugin.video.extractor/?url=https%3A%2F%2Fwww.tvplusgratis.org%2Fdisney-channel-en-vivo.php
+https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyJunior.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/1920px-2024_Disney_Jr._Logo.svg.png" group-title="Kids",Disney Jr.
-http://181.78.14.26:4000/play/a073/index.m3u8
+https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8
 
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Series;Peliculas",FX
-http://168.196.127.137:6001/play/a05u/index.m3u8
+https://cdnbarinas.tvzamora.com/fx/index.m3u8
 
 #EXTINF:-1 tvg-id="Tooncast.us@SD" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Kids",Tooncast
 http://190.61.42.218:9000/play/a06i/index.m3u8
