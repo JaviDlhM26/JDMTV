@@ -44,6 +44,18 @@ http://181.78.12.119:16123/play/ch18/index.m3u8
 #EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Deportes",ESPN 4 HD
 https://6.ftlly.com:443/espn4/mono.m3u8?token=96c1e5f4dd47fdd28b8a1ae8434b82bbb1634e17-fa-1796983882-1796965882|Referer=https://tvf90.com/&Origin=https://tvf90.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="Deportes",ESPN 5 HD
+https://8.ftlly.com:443/espn5/mono.m3u8?token=d330400b20cf55fb0fc714cab58cefccb7c6ebc7-a2-1796984459-1796966459|Referer=https://tvf90.com/&Origin=https://tvf90.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="@SD" tvg-logo="" group-title="Deportes",ESPN 6 HD
+
+
+#EXTINF:-1 tvg-id="@SD" tvg-logo="" group-title="Deportes",ESPN 7 HD
+
+
+#EXTINF:-1 tvg-id="@SD" tvg-logo="" group-title="Deportes",ESPN 5 HD
+
+
 #EXTINF:-1 tvg-id="FoxSports2.la" tvg-name="Fox Sports 2" group-title="Deportes",Fox Sports 2
 plugin://plugin.video.extractor/?url=https%3A%2F%2Ftvf90.com%2Fonline.php%3Fstream%3Dfoxsports2
 
