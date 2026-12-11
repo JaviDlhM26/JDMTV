@@ -2,12 +2,6 @@
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Nacionales",Caracol TV HD
 http://181.78.8.199:8000/play/a0b0/index.m3u8
 
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Nacionales",Caracol TV SD
-http://167.249.23.102:8000/play/a0i1/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Nacionales",Canal RCN SD
-http://45.173.231.22:8000/play/a00a/index.m3u8
-
 #EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Nacionales",Canal RCN HD
 http://181.78.17.228:8081/RCN-HD/index.m3u8
 
@@ -92,14 +86,17 @@ https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Series;Peliculas",FX
 https://cdnbarinas.tvzamora.com/fx/index.m3u8
 
+#EXTINF:-1 tvg-id="Cinecanal.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Series;Peliculas",Cine Canal
+https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="Series;Peliculas",Sony Channel
+https://cdnbarinas.tvzamora.com/sony/index.m3u8
+
 #EXTINF:-1 tvg-id="Tooncast.us@SD" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Kids",Tooncast
-http://190.61.42.218:9000/play/a06i/index.m3u8
+https://cdnbarinas.tvzamora.com/tooncast/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Series;Peliculas",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Series;Peliculas",HBO+
-http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Series;Peliculas",HBO 2
 http://45.171.64.30:6060/play/a00i/index.m3u8
