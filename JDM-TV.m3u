@@ -42,22 +42,34 @@ plugin://plugin.video.extractor/?url=https://tvf90.com/online/canal.php?stream=e
 http://181.78.12.119:16123/play/ch18/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Deportes",ESPN 4 HD
-https://6.ftlly.com:443/espn4/mono.m3u8?token=96c1e5f4dd47fdd28b8a1ae8434b82bbb1634e17-fa-1796983882-1796965882|Referer=https://tvf90.com/&Origin=https://tvf90.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://2.ftlly.com:443/espn4/mono.m3u8?token=24e18b28990bce9ef1b712fd88befced7f16f70d-a-1797033503-1797015503|Referer=https://tvf90.com/&Origin=https://tvf90.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="Deportes",ESPN 5 HD
-https://8.ftlly.com:443/espn5/mono.m3u8?token=d330400b20cf55fb0fc714cab58cefccb7c6ebc7-a2-1796984459-1796966459|Referer=https://tvf90.com/&Origin=https://tvf90.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://14.ftlly.com:443/espn5/mono.m3u8?token=0c5bd7730993a59b00f2cf96a0d6b34d4995f263-d9-1797033850-1797015850|Referer=https://tvf90.com/&Origin=https://tvf90.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="Deportes",ESPN 6 HD
-https://3.ftlly.com:443/espn6/mono.m3u8?token=4d9cccacbc799d5d28f1f93357100b850abcd363-58-1796987990-1796969990
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://5.ftlly.com:443/espn6/mono.m3u8?token=031eaa0c02d1f256a1e21f70c25e90d8f9a4b16b-94-1797033895-1797015895|Referer=https://tvf90.com/&Origin=https://tvf90.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" group-title="Deportes",ESPN 7 HD
-https://6.ftlly.com:443/espn7/mono.m3u8?token=1efae3477ba560d7fb6a7e9671d1cbbcf69d9f57-49-1796988270-1796970270
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://12.ftlly.com:443/espn7/mono.m3u8?token=26e8bac9d715a20897d300085ce0aef9d41e7aaf-c2-1797033935-1797015935|Referer=https://tvf90.com/&Origin=https://tvf90.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="ESPNPremium.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN 5 HD
-https://3.ftlly.com:443/espnpremium/mono.m3u8?token=3b6a423114189cb60f0b174016770362a030f1bc-cd-1796988345-1796970345
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://1.ftlly.com:443/espnpremium/mono.m3u8?token=a0fd0ddda9757a09469fcdc6cbd29496f73356aa-29-1797033990-1797015990|Referer=https://tvf90.com/&Origin=https://tvf90.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes",Fox Sports
-https://1.ftlly.com:443/foxsports/mono.m3u8?token=a2215b2d8f8db395c93dd97325fb6aab9d5aaf72-8-1796988768-1796970768
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://8.ftlly.com:443/foxsports/mono.m3u8?token=4b440ed10564d087fc70fd2c470dc8bd20f216eb-1a-1797034073-1797016073|Referer=https://tvf90.com/&Origin=https://tvf90.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="FoxSports2.la" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes",Fox Sports 2
 plugin://plugin.video.extractor/?url=https%3A%2F%2Ftvf90.com%2Fonline.php%3Fstream%3Dfoxsports2
