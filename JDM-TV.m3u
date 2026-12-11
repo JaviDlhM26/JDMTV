@@ -56,10 +56,13 @@ https://6.ftlly.com:443/espn7/mono.m3u8?token=1efae3477ba560d7fb6a7e9671d1cbbcf6
 #EXTINF:-1 tvg-id="ESPNPremium.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN 5 HD
 https://3.ftlly.com:443/espnpremium/mono.m3u8?token=3b6a423114189cb60f0b174016770362a030f1bc-cd-1796988345-1796970345
 
-#EXTINF:-1 tvg-id="FoxSports2.la" tvg-name="Fox Sports 2" group-title="Deportes",Fox Sports 2
+#EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes",Fox Sports
+https://1.ftlly.com:443/foxsports/mono.m3u8?token=a2215b2d8f8db395c93dd97325fb6aab9d5aaf72-8-1796988768-1796970768
+
+#EXTINF:-1 tvg-id="FoxSports2.la" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes",Fox Sports 2
 plugin://plugin.video.extractor/?url=https%3A%2F%2Ftvf90.com%2Fonline.php%3Fstream%3Dfoxsports2
 
-#EXTINF:-1 tvg-id="FoxSports3.la" tvg-name="Fox Sports 3" group-title="Deportes",Fox Sports 3
+#EXTINF:-1 tvg-id="FoxSports3.la" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Fox_sports_3_logo.svg/960px-Fox_sports_3_logo.svg.png" group-title="Deportes",Fox Sports 3
 plugin://plugin.video.extractor/?url=https%3A%2F%2Ftvf90.com%2Fonline.php%3Fstream%3Dfoxsports3
 
 #EXTINF:-1 tvg-id="LaKalle.co@SD" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="Musica",La Kalle
