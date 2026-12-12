@@ -1,5 +1,5 @@
 #EXTM3U x-tvg url=""
-#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="Nacionales",Caracol TV HD
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://github.com/JaviDlhM26/JDMTV/blob/ab824cab9569db105f43cb512483628d5ce3b60d/MIS%20LOGOS%20JDM%20TV/CARACOL%20TV%20-%20JDM.png" group-title="Nacionales",Caracol TV HD
 http://181.78.8.199:8000/play/a0b0/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Nacionales",Canal RCN HD
