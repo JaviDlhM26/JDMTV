@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-logo="https://raw.githubusercontent.com/JaviDlhM26/JDMTV/refs/heads/main/MIS%20LOGOS%20JDM%20TV/CARACOLTV-JDM.png" group-title="Nacionales",Caracol TV HD
 http://181.78.8.199:8000/play/a0b0/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Nacionales",Canal RCN HD
+#EXTINF:-1 tvg-id="CanalRCN.co@SD" tvg-logo="https://raw.githubusercontent.com/JaviDlhM26/JDMTV/refs/heads/main/MIS%20LOGOS%20JDM%20TV/RCN-JDM.png" group-title="Nacionales",Canal RCN HD
 http://181.78.17.228:8081/RCN-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolHD2.co@SD" tvg-logo="https://i.imgur.com/Fww94l9.png" group-title="Nacionales",Caracol HD2
