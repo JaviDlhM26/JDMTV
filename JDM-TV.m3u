@@ -83,13 +83,13 @@ https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://raw.githubusercontent.com/JaviDlhM26/JDMTV/refs/heads/main/MISLOGOSJDMTV/CARACOLINTERNACIONAL-JDM.png" group-title="Nacionales",Caracol Internacional
 http://190.123.76.22:8002/play/a06j/index.m3u8
 
-#EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Nacionales",RCN Mas 1
+#EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://raw.githubusercontent.com/JaviDlhM26/JDMTV/refs/heads/main/MISLOGOSJDMTV/RCNMAS-JDM.png" group-title="Nacionales",RCN Mas 1
 http://45.224.96.220:18000/play/a098/index.m3u8
 
-#EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://https://raw.githubusercontent.com/JaviDlhM26/JDMTV/refs/heads/main/MISLOGOSJDMTV/RCNMAS-JDM.png" group-title="Nacionales",RCN Mas 2
+#EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-logo="https://raw.githubusercontent.com/JaviDlhM26/JDMTV/refs/heads/main/MISLOGOSJDMTV/RCNMAS-JDM.png" group-title="Nacionales",RCN Mas 2
 https://rcntv-rcnmas-1-us.roku.wurl.tv/3000.m3u8
 
-#EXTINF:-1 tvg-id="RCNNovelas.co@SD" tvg-logo="https://i.imgur.com/9wxdWNQ.png" group-title="Nacionales",RCN Novelas
+#EXTINF:-1 tvg-id="RCNNovelas.co@SD" tvg-logo="https://raw.githubusercontent.com/JaviDlhM26/JDMTV/refs/heads/main/MISLOGOSJDMTV/RCNNOVELAS-JDM.png" group-title="Nacionales",RCN Novelas
 https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co@SD" tvg-logo="https://raw.githubusercontent.com/JaviDlhM26/JDMTV/refs/heads/main/MISLOGOSJDMTV/RCNINTERNACIONAL-JDM.png" group-title="Nacionales",Nuestra Tele Internacional
