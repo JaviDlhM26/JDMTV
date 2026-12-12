@@ -95,7 +95,7 @@ https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co@SD" tvg-logo="https://raw.githubusercontent.com/JaviDlhM26/JDMTV/refs/heads/main/MISLOGOSJDMTV/RCNINTERNACIONAL-JDM.png" group-title="Nacionales",Nuestra Tele Internacional
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
 
-#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Series;Peliculas",Star Channel
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@SD" tvg-logo="https://is.gd/STARCHANNEL.png" group-title="Series;Peliculas",Star Channel
 https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannel.us@SD" tvg-logo="https://i.imgur.com/aOa73uT.png" group-title="Kids",Disney Channel
