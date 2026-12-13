@@ -56,7 +56,7 @@ plugin://plugin.video.extractor/?url=https://tvf90.com/online.php?stream=espn6&r
 #EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-name="ESPN7LatinAmerica" tvg-logo="https://is.gd/ESPN7.png" group-title="Deportes",ESPN 7 HD
 plugin://plugin.video.extractor/?url=https://tvf90.com/online.php?stream=espn7&referer=https://tvf90.com/
 
-#EXTINF:-1 tvg-id="ESPNPremium.ar@SD" tvg-name="ESPNPremium" tvg-logo="https://is.gd/ESPNPREMIUM.png" group-title="Deportes",ESPN 5 HD
+#EXTINF:-1 tvg-id="ESPNPremium.ar@SD" tvg-name="ESPNPremium" tvg-logo="https://is.gd/ESPNPREMIUM.png" group-title="Deportes",ESPN PREMIUM
 plugin://plugin.video.extractor/?url=https://tvf90.com/online.php?stream=espnpremium&referer=https://tvf90.com/
 
 #EXTINF:-1 tvg-id="FoxSports.ar@SD" tvg-name="FoxSports" tvg-logo="https://is.gd/FOXSPORTS.png" group-title="Deportes",Fox Sports
