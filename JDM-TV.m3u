@@ -1,4 +1,4 @@
-#EXTM3U x-tvg url=""
+#EXTM3U x-tvg url="https://raw.githubusercontent.com/JaviDlhM26/JDMTV/refs/heads/main/guide.xml"
 #EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="CaracolTV" tvg-logo="https://is.gd/CARACOLTV.png" group-title="Nacionales",Caracol TV HD
 http://181.78.8.199:8000/play/a0b0/index.m3u8
 
