@@ -1,4 +1,4 @@
-#EXTM3U url-tvg=""
+#EXTM3U url-tvg="https://raw.githubusercontent.com/JaviDlhM26/MISGUIASCANALES/refs/heads/main/guide.xml"
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="CaracolTV" tvg-logo="https://is.gd/CARACOLTV.png" group-title="Nacionales",Caracol TV HD
 http://181.78.8.199:8000/play/a0b0/index.m3u8
 
