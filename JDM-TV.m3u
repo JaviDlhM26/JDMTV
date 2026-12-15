@@ -117,7 +117,7 @@ https://cdnbarinas.tvzamora.com/tooncast/index.m3u8
 #EXTINF:-1 tvg-id="HBO.co" tvg-name="HBOLatinAmerica" tvg-shift="0" tvg-logo="https://is.gd/HBOJDM.png" group-title="Series;Peliculas",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HBO2.co" tvg-name="HBO2LatinAmerica" tvg-shift="0" tvg-logo="https://is.gd/HBO2JDM.png" group-title="Series;Peliculas",HBO 2
+#EXTINF:-1 tvg-id="HBO2.co" tvg-name="HBO2LatinAmerica" tvg-shift="1" tvg-logo="https://is.gd/HBO2JDM.png" group-title="Series;Peliculas",HBO 2
 http://45.171.64.30:6060/play/a00i/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOFamily.co" tvg-name="HBOFamilyLatinAmerica" tvg-logo="https://is.gd/HBOFAMILYJDM.png" group-title="Series;Peliculas",HBO Family
