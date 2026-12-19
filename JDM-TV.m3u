@@ -128,3 +128,6 @@ http://45.171.64.30:6060/play/a00i/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOFamily.co" tvg-name="HBOFamilyLatinAmerica" tvg-logo="https://is.gd/HBOFAMILYJDM.png" group-title="Series;Peliculas",HBO Family
 http://45.171.64.30:6060/play/a00k/index.m3u8
+
+#EXTINF:-1 tvg-id="HBOXtreme.co" tvg-name="HBOXtremeLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="Series;Peliculas",HBO Xtreme
+http://45.171.64.30:6060/play/a00l/index.m3u8
