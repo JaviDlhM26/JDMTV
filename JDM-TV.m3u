@@ -132,5 +132,8 @@ http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="HBOXtreme.co" tvg-name="HBOXtremeLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="Series;Peliculas",HBO Xtreme
 http://45.171.64.30:6060/play/a00l/index.m3u8
 
-#EXTINF:-1 tvg-id="HBOXtreme.co" tvg-name="HBOXtremeLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="Series;Peliculas",HBO Prueba
+#EXTINF:-1 tvg-id="HBOPlus.co" tvg-name="HBOPlusLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Series;Peliculas",HBO+
 http://45.171.64.30:6060/play/a00j/index.m3u8
+
+#EXTINF:-1 tvg-id="HBOPlus.co" tvg-name="HBOPlusLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Series;Peliculas",HBO+
+http://45.171.64.30:6060/play/a00m/index.m3u8
