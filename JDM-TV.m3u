@@ -135,5 +135,5 @@ http://45.171.64.30:6060/play/a00l/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlus.co" tvg-name="HBOPlusLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Series;Peliculas",HBO+
 http://45.171.64.30:6060/play/a00j/index.m3u8
 
-#EXTINF:-1 tvg-id="HBOPlus.co" tvg-name="HBOPlusLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Series;Peliculas",HBO+
+#EXTINF:-1 tvg-id="HBOPlus.co" tvg-name="HBOPlusLatinAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Series;Peliculas",HBO prueba
 http://45.171.64.30:6060/play/a00l/index.m3u8
