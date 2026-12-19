@@ -27,6 +27,9 @@ plugin://plugin.video.extractor/?url=https://tvf90.com/online.php?stream=winspor
 #EXTINF:-1 tvg-id="WinPlusFutbol.co" tvg-name="WinPlusFutbol" tvg-logo="https://is.gd/WINMAS.png" group-title="Deportes",Win+ Futbol Opc2
 https://khala.futvivosk.com/winplus/mono.m3u8?token=c5be4a708c6874e7e4989281a073755c633b2e83-62-1797671462-1797653462
 
+#EXTINF:-1 tvg-id="WinPlusFutbol.co" tvg-name="WinPlusFutbol" tvg-logo="https://is.gd/WINMAS.png" group-title="Deportes",Win+ Futbol Opc3
+plugin://plugin.video.winplus/?action=play
+
 #EXTINF:-1 tvg-id="DSports.co" tvg-name="DSports" tvg-logo="https://is.gd/DSPORTS.png" group-title="Deportes",DSports
 plugin://plugin.video.extractor/?url=https%3A%2F%2Ftvf90.com%2Fonline.php%3Fstream%3Ddsports
 
