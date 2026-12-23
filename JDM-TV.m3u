@@ -100,7 +100,7 @@ https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
 
 #EXTINF:-1 tvg-id="StarChannel.co" tvg-name="StarChannelLatinAmerica" tvg-logo="https://is.gd/STARCHANNEL.png" group-title="Series;Peliculas",Star Channel
-https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
+http://181.78.8.199:8000/play/a0c9/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannel.co" tvg-name="DisneyChannel" tvg-logo="https://is.gd/DISNEYCHANNEL.png" group-title="Kids",Disney Channel
 https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
