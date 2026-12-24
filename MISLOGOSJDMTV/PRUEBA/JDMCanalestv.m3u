@@ -56,66 +56,33 @@ http://181.78.8.199:8000/play/a0c8/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel",Star Channel
 http://181.78.8.199:8000/play/a0c9/index.m3u8
 
-#EXTINF:-1 tvg-id="a0d0",a0d0
-http://181.78.8.199:8000/play/a0d0/index.m3u8
-#EXTINF:-1 tvg-id="a0d1",a0d1
-http://181.78.8.199:8000/play/a0d1/index.m3u8
-#EXTINF:-1 tvg-id="a0d2",a0d2
+#EXTINF:-1 tvg-id="CanalCongreso",Canal Congreso
 http://181.78.8.199:8000/play/a0d2/index.m3u8
-#EXTINF:-1 tvg-id="a0d3",a0d3
-http://181.78.8.199:8000/play/a0d3/index.m3u8
-#EXTINF:-1 tvg-id="a0d4",a0d4
-http://181.78.8.199:8000/play/a0d4/index.m3u8
-#EXTINF:-1 tvg-id="a0d5",a0d5
-http://181.78.8.199:8000/play/a0d5/index.m3u8
-#EXTINF:-1 tvg-id="a0d6",a0d6
-http://181.78.8.199:8000/play/a0d6/index.m3u8
-#EXTINF:-1 tvg-id="a0d7",a0d7
-http://181.78.8.199:8000/play/a0d7/index.m3u8
-#EXTINF:-1 tvg-id="a0d8",a0d8
-http://181.78.8.199:8000/play/a0d8/index.m3u8
-#EXTINF:-1 tvg-id="a0d9",a0d9
-http://181.78.8.199:8000/play/a0d9/index.m3u8
-#EXTINF:-1 tvg-id="a0e0",a0e0
+
+#EXTINF:-1 tvg-id="DPelicula",DPelicula
 http://181.78.8.199:8000/play/a0e0/index.m3u8
-#EXTINF:-1 tvg-id="a0e1",a0e1
+
+#EXTINF:-1 tvg-id="CineMexicano",Cine Mexicano
 http://181.78.8.199:8000/play/a0e1/index.m3u8
-#EXTINF:-1 tvg-id="a0e2",a0e2
+
+#EXTINF:-1 tvg-id="UnivisionPlus",Univision+
 http://181.78.8.199:8000/play/a0e2/index.m3u8
-#EXTINF:-1 tvg-id="a0e3",a0e3
-http://181.78.8.199:8000/play/a0e3/index.m3u8
+
 #EXTINF:-1 tvg-id="a0e4",a0e4
 http://181.78.8.199:8000/play/a0e4/index.m3u8
-#EXTINF:-1 tvg-id="a0e5",a0e5
+
+#EXTINF:-1 tvg-id="TVAgro",TV Agro
 http://181.78.8.199:8000/play/a0e5/index.m3u8
-#EXTINF:-1 tvg-id="a0e6",a0e6
+
+#EXTINF:-1 tvg-id="SonyChannel",Sony Channel
 http://181.78.8.199:8000/play/a0e6/index.m3u8
-#EXTINF:-1 tvg-id="a0e7",a0e7
+
+#EXTINF:-1 tvg-id="Sony Movies",Sony Movies
 http://181.78.8.199:8000/play/a0e7/index.m3u8
-#EXTINF:-1 tvg-id="a0e8",a0e8
+
+#EXTINF:-1 tvg-id="CableNoticias",Cable Noticias
 http://181.78.8.199:8000/play/a0e8/index.m3u8
-#EXTINF:-1 tvg-id="a0e9",a0e9
-http://181.78.8.199:8000/play/a0e9/index.m3u8
-#EXTINF:-1 tvg-id="a0f0",a0f0
-http://181.78.8.199:8000/play/a0f0/index.m3u8
-#EXTINF:-1 tvg-id="a0f1",a0f1
-http://181.78.8.199:8000/play/a0f1/index.m3u8
-#EXTINF:-1 tvg-id="a0f2",a0f2
-http://181.78.8.199:8000/play/a0f2/index.m3u8
-#EXTINF:-1 tvg-id="a0f3",a0f3
-http://181.78.8.199:8000/play/a0f3/index.m3u8
-#EXTINF:-1 tvg-id="a0f4",a0f4
-http://181.78.8.199:8000/play/a0f4/index.m3u8
-#EXTINF:-1 tvg-id="a0f5",a0f5
-http://181.78.8.199:8000/play/a0f5/index.m3u8
-#EXTINF:-1 tvg-id="a0f6",a0f6
-http://181.78.8.199:8000/play/a0f6/index.m3u8
-#EXTINF:-1 tvg-id="a0f7",a0f7
-http://181.78.8.199:8000/play/a0f7/index.m3u8
-#EXTINF:-1 tvg-id="a0f8",a0f8
-http://181.78.8.199:8000/play/a0f8/index.m3u8
-#EXTINF:-1 tvg-id="a0f9",a0f9
-http://181.78.8.199:8000/play/a0f9/index.m3u8
+
 #EXTINF:-1 tvg-id="a0g0",a0g0
 http://181.78.8.199:8000/play/a0g0/index.m3u8
 #EXTINF:-1 tvg-id="a0g1",a0g1
