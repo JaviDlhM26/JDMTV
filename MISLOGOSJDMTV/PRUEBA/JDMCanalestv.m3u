@@ -29,38 +29,33 @@ http://181.78.8.199:8000/play/a0b2/index.m3u8
 #EXTINF:-1 tvg-id="ESPN3",ESPN 3
 http://181.78.8.199:8000/play/a0b3/index.m3u8
 
-#EXTINF:-1 tvg-id="a0b4",a0b4
-http://181.78.8.199:8000/play/a0b4/index.m3u8
-#EXTINF:-1 tvg-id="a0b5",a0b5
-http://181.78.8.199:8000/play/a0b5/index.m3u8
-#EXTINF:-1 tvg-id="a0b6",a0b6
-http://181.78.8.199:8000/play/a0b6/index.m3u8
-#EXTINF:-1 tvg-id="a0b7",a0b7
-http://181.78.8.199:8000/play/a0b7/index.m3u8
-#EXTINF:-1 tvg-id="a0b8",a0b8
-http://181.78.8.199:8000/play/a0b8/index.m3u8
-#EXTINF:-1 tvg-id="a0b9",a0b9
-http://181.78.8.199:8000/play/a0b9/index.m3u8
-#EXTINF:-1 tvg-id="a0c0",a0c0
+#EXTINF:-1 tvg-id="DistritoComedia",Distrito Comedia
 http://181.78.8.199:8000/play/a0c0/index.m3u8
-#EXTINF:-1 tvg-id="a0c1",a0c1
-http://181.78.8.199:8000/play/a0c1/index.m3u8
-#EXTINF:-1 tvg-id="a0c2",a0c2
+
+#EXTINF:-1 tvg-id="H&H",H&H
 http://181.78.8.199:8000/play/a0c2/index.m3u8
-#EXTINF:-1 tvg-id="a0c3",a0c3
+
+#EXTINF:-1 tvg-id="Discovery Kids",Discovery Kids
 http://181.78.8.199:8000/play/a0c3/index.m3u8
-#EXTINF:-1 tvg-id="a0c4",a0c4
+
+#EXTINF:-1 tvg-id="Discovery Channel",Discovery Channel
 http://181.78.8.199:8000/play/a0c4/index.m3u8
-#EXTINF:-1 tvg-id="a0c5",a0c5
+
+#EXTINF:-1 tvg-id="ID",ID
 http://181.78.8.199:8000/play/a0c5/index.m3u8
-#EXTINF:-1 tvg-id="a0c6",a0c6
+
+#EXTINF:-1 tvg-id="KanalDrama",Kanal Drama
 http://181.78.8.199:8000/play/a0c6/index.m3u8
-#EXTINF:-1 tvg-id="a0c7",a0c7
+
+#EXTINF:-1 tvg-id="NatGeo",NatGeo
 http://181.78.8.199:8000/play/a0c7/index.m3u8
-#EXTINF:-1 tvg-id="a0c8",a0c8
+
+#EXTINF:-1 tvg-id="FMHmovies",FMH Movies
 http://181.78.8.199:8000/play/a0c8/index.m3u8
-#EXTINF:-1 tvg-id="a0c9",a0c9
+
+#EXTINF:-1 tvg-id="StarChannel",Star Channel
 http://181.78.8.199:8000/play/a0c9/index.m3u8
+
 #EXTINF:-1 tvg-id="a0d0",a0d0
 http://181.78.8.199:8000/play/a0d0/index.m3u8
 #EXTINF:-1 tvg-id="a0d1",a0d1
