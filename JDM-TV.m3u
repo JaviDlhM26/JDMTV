@@ -31,6 +31,9 @@ plugin://plugin.video.extractor/?url=https://tvf90.com/online.php?stream=winspor
 #EXTINF:-1 tvg-id="WinPlusFutbol.co" tvg-name="WinPlusFutbol" tvg-logo="https://is.gd/WINMAS.png" group-title="Deportes",Win+ Futbol Opc2
 http://190.61.42.218:9000/play/a01s/index.m3u8
 
+#EXTINF:-1 tvg-id="WinPlusFutbol.co" tvg-name="WinPlusFutbol" tvg-logo="https://is.gd/WINMAS.png" group-title="Deportes",Win+ Futbol Opc3
+http://190.109.2.92:8000/play/a07t/index.m3u8
+
 #EXTINF:-1 tvg-id="DSports.co" tvg-name="DSports" tvg-logo="https://is.gd/DSPORTS.png" group-title="Deportes",DSports
 plugin://plugin.video.extractor/?url=https%3A%2F%2Ftvf90.com%2Fonline.php%3Fstream%3Ddsports
 
