@@ -1,51 +1,11 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/JaviDlhM26/MISGUIASCANALES/refs/heads/main/guide.xml"
 
-#EXTINF:-1 tvg-id="a00a",a00a
-http://190.109.2.92:8000/play/a00a/index.m3u8
-#EXTINF:-1 tvg-id="a00b",a00b
-http://190.109.2.92:8000/play/a00b/index.m3u8
-#EXTINF:-1 tvg-id="a00c",a00c
-http://190.109.2.92:8000/play/a00c/index.m3u8
-#EXTINF:-1 tvg-id="a00d",a00d
-http://190.109.2.92:8000/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="a00e",a00e
-http://190.109.2.92:8000/play/a00e/index.m3u8
-#EXTINF:-1 tvg-id="a00f",a00f
-http://190.109.2.92:8000/play/a00f/index.m3u8
-#EXTINF:-1 tvg-id="a00g",a00g
-http://190.109.2.92:8000/play/a00g/index.m3u8
-#EXTINF:-1 tvg-id="a00h",a00h
-http://190.109.2.92:8000/play/a00h/index.m3u8
-#EXTINF:-1 tvg-id="a00i",a00i
-http://190.109.2.92:8000/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="a00j",a00j
-http://190.109.2.92:8000/play/a00j/index.m3u8
-#EXTINF:-1 tvg-id="a00k",a00k
-http://190.109.2.92:8000/play/a00k/index.m3u8
-#EXTINF:-1 tvg-id="a00l",a00l
-http://190.109.2.92:8000/play/a00l/index.m3u8
-#EXTINF:-1 tvg-id="a00m",a00m
-http://190.109.2.92:8000/play/a00m/index.m3u8
-#EXTINF:-1 tvg-id="a00n",a00n
-http://190.109.2.92:8000/play/a00n/index.m3u8
-#EXTINF:-1 tvg-id="a00o",a00o
-http://190.109.2.92:8000/play/a00o/index.m3u8
-#EXTINF:-1 tvg-id="a00p",a00p
-http://190.109.2.92:8000/play/a00p/index.m3u8
-#EXTINF:-1 tvg-id="a00q",a00q
+#EXTINF:-1 tvg-id="CaracolTV",CaracolTV
 http://190.109.2.92:8000/play/a00q/index.m3u8
-#EXTINF:-1 tvg-id="a00r",a00r
-http://190.109.2.92:8000/play/a00r/index.m3u8
-#EXTINF:-1 tvg-id="a00s",a00s
-http://190.109.2.92:8000/play/a00s/index.m3u8
-#EXTINF:-1 tvg-id="a00t",a00t
-http://190.109.2.92:8000/play/a00t/index.m3u8
-#EXTINF:-1 tvg-id="a00u",a00u
-http://190.109.2.92:8000/play/a00u/index.m3u8
-#EXTINF:-1 tvg-id="a00v",a00v
-http://190.109.2.92:8000/play/a00v/index.m3u8
-#EXTINF:-1 tvg-id="a00w",a00w
+
+#EXTINF:-1 tvg-id="CanalRCN",RCN
 http://190.109.2.92:8000/play/a00w/index.m3u8
+
 #EXTINF:-1 tvg-id="a00x",a00x
 http://190.109.2.92:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="a00y",a00y
