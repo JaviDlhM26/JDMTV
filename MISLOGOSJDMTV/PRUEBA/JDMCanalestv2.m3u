@@ -42,64 +42,9 @@ http://190.109.2.92:8000/play/a03j/index.m3u8
 #EXTINF:-1 tvg-id="Bethel",Bethel
 http://190.109.2.92:8000/play/a03w/index.m3u8
 
-#EXTINF:-1 tvg-id="a03x",a03x
-http://190.109.2.92:8000/play/a03x/index.m3u8
-#EXTINF:-1 tvg-id="a03y",a03y
-http://190.109.2.92:8000/play/a03y/index.m3u8
-#EXTINF:-1 tvg-id="a03z",a03z
+#EXTINF:-1 tvg-id="NA2",NA2
 http://190.109.2.92:8000/play/a03z/index.m3u8
-#EXTINF:-1 tvg-id="a04a",a04a
-http://190.109.2.92:8000/play/a04a/index.m3u8
-#EXTINF:-1 tvg-id="a04b",a04b
-http://190.109.2.92:8000/play/a04b/index.m3u8
-#EXTINF:-1 tvg-id="a04c",a04c
-http://190.109.2.92:8000/play/a04c/index.m3u8
-#EXTINF:-1 tvg-id="a04d",a04d
-http://190.109.2.92:8000/play/a04d/index.m3u8
-#EXTINF:-1 tvg-id="a04e",a04e
-http://190.109.2.92:8000/play/a04e/index.m3u8
-#EXTINF:-1 tvg-id="a04f",a04f
-http://190.109.2.92:8000/play/a04f/index.m3u8
-#EXTINF:-1 tvg-id="a04g",a04g
-http://190.109.2.92:8000/play/a04g/index.m3u8
-#EXTINF:-1 tvg-id="a04h",a04h
-http://190.109.2.92:8000/play/a04h/index.m3u8
-#EXTINF:-1 tvg-id="a04i",a04i
-http://190.109.2.92:8000/play/a04i/index.m3u8
-#EXTINF:-1 tvg-id="a04j",a04j
-http://190.109.2.92:8000/play/a04j/index.m3u8
-#EXTINF:-1 tvg-id="a04k",a04k
-http://190.109.2.92:8000/play/a04k/index.m3u8
-#EXTINF:-1 tvg-id="a04l",a04l
-http://190.109.2.92:8000/play/a04l/index.m3u8
-#EXTINF:-1 tvg-id="a04m",a04m
-http://190.109.2.92:8000/play/a04m/index.m3u8
-#EXTINF:-1 tvg-id="a04n",a04n
-http://190.109.2.92:8000/play/a04n/index.m3u8
-#EXTINF:-1 tvg-id="a04o",a04o
-http://190.109.2.92:8000/play/a04o/index.m3u8
-#EXTINF:-1 tvg-id="a04p",a04p
-http://190.109.2.92:8000/play/a04p/index.m3u8
-#EXTINF:-1 tvg-id="a04q",a04q
-http://190.109.2.92:8000/play/a04q/index.m3u8
-#EXTINF:-1 tvg-id="a04r",a04r
-http://190.109.2.92:8000/play/a04r/index.m3u8
-#EXTINF:-1 tvg-id="a04s",a04s
-http://190.109.2.92:8000/play/a04s/index.m3u8
-#EXTINF:-1 tvg-id="a04t",a04t
-http://190.109.2.92:8000/play/a04t/index.m3u8
-#EXTINF:-1 tvg-id="a04u",a04u
-http://190.109.2.92:8000/play/a04u/index.m3u8
-#EXTINF:-1 tvg-id="a04v",a04v
-http://190.109.2.92:8000/play/a04v/index.m3u8
-#EXTINF:-1 tvg-id="a04w",a04w
-http://190.109.2.92:8000/play/a04w/index.m3u8
-#EXTINF:-1 tvg-id="a04x",a04x
-http://190.109.2.92:8000/play/a04x/index.m3u8
-#EXTINF:-1 tvg-id="a04y",a04y
-http://190.109.2.92:8000/play/a04y/index.m3u8
-#EXTINF:-1 tvg-id="a04z",a04z
-http://190.109.2.92:8000/play/a04z/index.m3u8
+
 #EXTINF:-1 tvg-id="a05a",a05a
 http://190.109.2.92:8000/play/a05a/index.m3u8
 #EXTINF:-1 tvg-id="a05b",a05b
