@@ -45,7 +45,7 @@ http://190.109.2.92:8000/play/a03w/index.m3u8
 #EXTINF:-1 tvg-id="ZonaLatina",Zona Latina
 http://190.109.2.92:8000/play/a03z/index.m3u8
 
-#EXTINF:-1 tvg-id="CaracolTV",CaracolTV
+#EXTINF:-1 tvg-id="CaracolHD2",CaracolHD2
 http://190.109.2.92:8000/play/a05u/index.m3u8
 
 #EXTINF:-1 tvg-id="WinSports",Win Sports
