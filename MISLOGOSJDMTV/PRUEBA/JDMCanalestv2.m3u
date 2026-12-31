@@ -30,7 +30,7 @@ http://190.109.2.92:8000/play/a02a/index.m3u8
 #EXTINF:-1 tvg-id="Tve",Tve
 http://190.109.2.92:8000/play/a02b/index.m3u8
 
-#EXTINF:-1 tvg-id="NA",NA
+#EXTINF:-1 tvg-id="ViaX",VIA X
 http://190.109.2.92:8000/play/a02n/index.m3u8
 
 #EXTINF:-1 tvg-id="Teleantioquia",Teleantioquia
@@ -42,7 +42,7 @@ http://190.109.2.92:8000/play/a03j/index.m3u8
 #EXTINF:-1 tvg-id="Bethel",Bethel
 http://190.109.2.92:8000/play/a03w/index.m3u8
 
-#EXTINF:-1 tvg-id="NA2",NA2
+#EXTINF:-1 tvg-id="ZonaLatina",ZonaLatina
 http://190.109.2.92:8000/play/a03z/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolTV",CaracolTV
