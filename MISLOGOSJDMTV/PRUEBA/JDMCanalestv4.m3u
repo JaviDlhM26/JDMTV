@@ -6,7 +6,7 @@ http://190.14.10.19:16000/play/a02b/index.m3u8
 #EXTINF:-1 tvg-id="Cartoonito",Cartoonito
 http://190.14.10.19:16000/play/a02c/index.m3u8
 
-#EXTINF:-1 tvg-id="DisneyPlus",Disney+
+#EXTINF:-1 tvg-id="DisneyJunior",Disney Junior
 http://190.14.10.19:16000/play/a02d/index.m3u8
 
 #EXTINF:-1 tvg-id="Semillitas",Canal Semillitas
@@ -98,9 +98,6 @@ http://190.14.10.19:16000/play/a05m/index.m3u8
 
 #EXTINF:-1 tvg-id="ESNE",ESNE
 http://190.14.10.19:16000/play/a05q/index.m3u8
-
-#EXTINF:-1 tvg-id="Venus",Venus
-http://190.14.10.19:16000/play/a05r/index.m3u8
 
 #EXTINF:-1 tvg-id="TVAztecaGuate",TV Azteca Guate
 http://190.14.10.19:16000/play/a05t/index.m3u8
@@ -195,27 +192,26 @@ http://190.14.10.19:16000/play/a09k/index.m3u8
 #EXTINF:-1 tvg-id="ESNE",ESNE
 http://190.14.10.19:16000/play/a09n/index.m3u8
 
-#EXTINF:-1 tvg-id="a09o",a09o
-http://190.14.10.19:16000/play/a09o/index.m3u8
-#EXTINF:-1 tvg-id="a09p",a09p
-http://190.14.10.19:16000/play/a09p/index.m3u8
-#EXTINF:-1 tvg-id="a09q",a09q
+#EXTINF:-1 tvg-id="LasEstrellas",LasEstrellas
 http://190.14.10.19:16000/play/a09q/index.m3u8
-#EXTINF:-1 tvg-id="a09r",a09r
+
+#EXTINF:-1 tvg-id="Tlnovelas",Tlnovelas
 http://190.14.10.19:16000/play/a09r/index.m3u8
-#EXTINF:-1 tvg-id="a09s",a09s
+
+#EXTINF:-1 tvg-id="ESPN6",ESPN6
 http://190.14.10.19:16000/play/a09s/index.m3u8
-#EXTINF:-1 tvg-id="a09t",a09t
+
+#EXTINF:-1 tvg-id="ESPN4",ESPN4
 http://190.14.10.19:16000/play/a09t/index.m3u8
-#EXTINF:-1 tvg-id="a09u",a09u
-http://190.14.10.19:16000/play/a09u/index.m3u8
-#EXTINF:-1 tvg-id="a09v",a09v
+
+#EXTINF:-1 tvg-id="TNTSports",TNT Sports
 http://190.14.10.19:16000/play/a09v/index.m3u8
-#EXTINF:-1 tvg-id="a09w",a09w
-http://190.14.10.19:16000/play/a09w/index.m3u8
-#EXTINF:-1 tvg-id="a09x",a09x
+
+#EXTINF:-1 tvg-id="DistritoComedia",Distrito Comedia
 http://190.14.10.19:16000/play/a09x/index.m3u8
-#EXTINF:-1 tvg-id="a09y",a09y
+
+#EXTINF:-1 tvg-id="DPelicula",DPelicula
 http://190.14.10.19:16000/play/a09y/index.m3u8
-#EXTINF:-1 tvg-id="a09z",a09z
+
+#EXTINF:-1 tvg-id="NacionDeportesPremium",Nacion Deportes Premium
 http://190.14.10.19:16000/play/a09z/index.m3u8
