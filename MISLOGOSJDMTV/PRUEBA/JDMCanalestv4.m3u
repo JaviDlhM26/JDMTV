@@ -159,90 +159,42 @@ http://190.14.10.19:16000/play/a07w/index.m3u8
 #EXTINF:-1 tvg-id="TNTSeries",TNT Series
 http://190.14.10.19:16000/play/a07x/index.m3u8
 
-#EXTINF:-1 tvg-id="a07y",a07y
+#EXTINF:-1 tvg-id="DiscoveryChannel",Discovery Channel
 http://190.14.10.19:16000/play/a07y/index.m3u8
-#EXTINF:-1 tvg-id="a07z",a07z
+
+#EXTINF:-1 tvg-id="DiscoveryWorld",Discovery World
 http://190.14.10.19:16000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="a08a",a08a
-http://190.14.10.19:16000/play/a08a/index.m3u8
-#EXTINF:-1 tvg-id="a08b",a08b
-http://190.14.10.19:16000/play/a08b/index.m3u8
-#EXTINF:-1 tvg-id="a08c",a08c
-http://190.14.10.19:16000/play/a08c/index.m3u8
-#EXTINF:-1 tvg-id="a08d",a08d
-http://190.14.10.19:16000/play/a08d/index.m3u8
-#EXTINF:-1 tvg-id="a08e",a08e
-http://190.14.10.19:16000/play/a08e/index.m3u8
-#EXTINF:-1 tvg-id="a08f",a08f
-http://190.14.10.19:16000/play/a08f/index.m3u8
-#EXTINF:-1 tvg-id="a08g",a08g
-http://190.14.10.19:16000/play/a08g/index.m3u8
-#EXTINF:-1 tvg-id="a08h",a08h
-http://190.14.10.19:16000/play/a08h/index.m3u8
-#EXTINF:-1 tvg-id="a08i",a08i
-http://190.14.10.19:16000/play/a08i/index.m3u8
-#EXTINF:-1 tvg-id="a08j",a08j
-http://190.14.10.19:16000/play/a08j/index.m3u8
-#EXTINF:-1 tvg-id="a08k",a08k
+
+#EXTINF:-1 tvg-id="HBOXtreme",HBO XTREME
 http://190.14.10.19:16000/play/a08k/index.m3u8
-#EXTINF:-1 tvg-id="a08l",a08l
-http://190.14.10.19:16000/play/a08l/index.m3u8
-#EXTINF:-1 tvg-id="a08m",a08m
-http://190.14.10.19:16000/play/a08m/index.m3u8
-#EXTINF:-1 tvg-id="a08n",a08n
-http://190.14.10.19:16000/play/a08n/index.m3u8
-#EXTINF:-1 tvg-id="a08o",a08o
-http://190.14.10.19:16000/play/a08o/index.m3u8
-#EXTINF:-1 tvg-id="a08p",a08p
-http://190.14.10.19:16000/play/a08p/index.m3u8
-#EXTINF:-1 tvg-id="a08q",a08q
+
+#EXTINF:-1 tvg-id="GoldenPremier2",Golden Premier 2
 http://190.14.10.19:16000/play/a08q/index.m3u8
-#EXTINF:-1 tvg-id="a08r",a08r
-http://190.14.10.19:16000/play/a08r/index.m3u8
-#EXTINF:-1 tvg-id="a08s",a08s
-http://190.14.10.19:16000/play/a08s/index.m3u8
-#EXTINF:-1 tvg-id="a08t",a08t
-http://190.14.10.19:16000/play/a08t/index.m3u8
-#EXTINF:-1 tvg-id="a08u",a08u
-http://190.14.10.19:16000/play/a08u/index.m3u8
-#EXTINF:-1 tvg-id="a08v",a08v
+
+#EXTINF:-1 tvg-id="Nanal3",Canal 3
 http://190.14.10.19:16000/play/a08v/index.m3u8
-#EXTINF:-1 tvg-id="a08w",a08w
-http://190.14.10.19:16000/play/a08w/index.m3u8
-#EXTINF:-1 tvg-id="a08x",a08x
-http://190.14.10.19:16000/play/a08x/index.m3u8
-#EXTINF:-1 tvg-id="a08y",a08y
-http://190.14.10.19:16000/play/a08y/index.m3u8
-#EXTINF:-1 tvg-id="a08z",a08z
-http://190.14.10.19:16000/play/a08z/index.m3u8
-#EXTINF:-1 tvg-id="a09a",a09a
+
+#EXTINF:-1 tvg-id="TelemundoInternacional",Telemundo Internacional
 http://190.14.10.19:16000/play/a09a/index.m3u8
-#EXTINF:-1 tvg-id="a09b",a09b
+
+#EXTINF:-1 tvg-id="TNTNovelas",TNT Novelas
 http://190.14.10.19:16000/play/a09b/index.m3u8
-#EXTINF:-1 tvg-id="a09c",a09c
+
+#EXTINF:-1 tvg-id="Univision",Univision
 http://190.14.10.19:16000/play/a09c/index.m3u8
-#EXTINF:-1 tvg-id="a09d",a09d
+
+#EXTINF:-1 tvg-id="AnimalPlanet",Animal Planet
 http://190.14.10.19:16000/play/a09d/index.m3u8
-#EXTINF:-1 tvg-id="a09e",a09e
+
+#EXTINF:-1 tvg-id="ESPN5",ESPN5
 http://190.14.10.19:16000/play/a09e/index.m3u8
-#EXTINF:-1 tvg-id="a09f",a09f
-http://190.14.10.19:16000/play/a09f/index.m3u8
-#EXTINF:-1 tvg-id="a09g",a09g
-http://190.14.10.19:16000/play/a09g/index.m3u8
-#EXTINF:-1 tvg-id="a09h",a09h
-http://190.14.10.19:16000/play/a09h/index.m3u8
-#EXTINF:-1 tvg-id="a09i",a09i
-http://190.14.10.19:16000/play/a09i/index.m3u8
-#EXTINF:-1 tvg-id="a09j",a09j
-http://190.14.10.19:16000/play/a09j/index.m3u8
-#EXTINF:-1 tvg-id="a09k",a09k
+
+#EXTINF:-1 tvg-id="A&E",A&E
 http://190.14.10.19:16000/play/a09k/index.m3u8
-#EXTINF:-1 tvg-id="a09l",a09l
-http://190.14.10.19:16000/play/a09l/index.m3u8
-#EXTINF:-1 tvg-id="a09m",a09m
-http://190.14.10.19:16000/play/a09m/index.m3u8
-#EXTINF:-1 tvg-id="a09n",a09n
+
+#EXTINF:-1 tvg-id="ESNE",ESNE
 http://190.14.10.19:16000/play/a09n/index.m3u8
+
 #EXTINF:-1 tvg-id="a09o",a09o
 http://190.14.10.19:16000/play/a09o/index.m3u8
 #EXTINF:-1 tvg-id="a09p",a09p
